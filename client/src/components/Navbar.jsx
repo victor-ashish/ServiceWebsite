@@ -24,6 +24,8 @@ export default function Navbar() {
           <NavLink to="/">Home</NavLink>
           <NavLink to="/services">Services</NavLink>
           <NavLink to="/about">About</NavLink>
+          <NavLink to="/training">Training</NavLink>
+          <NavLink to="/career">Career</NavLink>
           <NavLink to="/contact">Contact</NavLink>
         </nav>
 
@@ -51,6 +53,8 @@ export default function Navbar() {
           <NavLink to="/" onClick={closeMenu}>Home</NavLink>
           <NavLink to="/services" onClick={closeMenu}>Services</NavLink>
           <NavLink to="/about" onClick={closeMenu}>About</NavLink>
+          <NavLink to="/training" onClick={closeMenu}>Training</NavLink>
+          <NavLink to="/career" onClick={closeMenu}>Career</NavLink>
           <NavLink to="/contact" onClick={closeMenu}>Contact</NavLink>
           <NavLink to="/contact" className="btn btn--primary mobile-menu__cta" onClick={closeMenu}>
             Contact Our Team
