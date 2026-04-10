@@ -1,0 +1,261 @@
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.hero__content h1 {
+  margin: 0;
+  font-size: clamp(2.6rem, 3.5vw, 4.8rem);
+  line-height: 1.08;
+  max-width: 780px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.1), 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.hero__text {
+  margin: 1.3rem 0 0;
+  max-width: 700px;
+  color: var(--muted);
+  font-size: 1.06rem;
+  line-height: 1.95;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.hero__media { position: relative; min-width: 0; }
+
+.image-panel {
+  position: relative;
+  border-radius: 30px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  background: #fff;
+}
+
+.image-panel img {
+  width: 100%;
+  height: 620px;
+  object-fit: cover;
+  transition: transform 500ms ease;
+}
+
+.image-panel:hover img {
+  transform: scale(1.06);
+}
+
+.floating-card {
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  padding: 1.35rem;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(29, 78, 216, 0.12);
+  box-shadow: var(--shadow);
+}
+
+.floating-card h3,
+.floating-card p { margin: 0; }
+
+.floating-card h3 {
+  font-size: 1.05rem;
+}
+
+.floating-card p {
+  color: var(--blue);
+  margin-top: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+.progress-group {
+  display: grid;
+  gap: 0.45rem;
+  margin-top: 0.8rem;
+  color: rgba(15, 23, 42, 0.8);
+  font-size: 0.95rem;
+}
+
+.progress {
+  width: 100%;
+  height: 10px;
+  background: rgba(29, 78, 216, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress > div {
+  height: 100%;
+  background: var(--blue);
+  border-radius: inherit;
+}
+
+.portfolio-section__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.portfolio-section__image {
+  overflow: hidden;
+  border-radius: 30px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  background: #fff;
+}
+
+.portfolio-section__image img {
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+  transition: transform 500ms ease;
+}
+
+.portfolio-section__image:hover img {
+  transform: scale(1.05);
+}
+
+.portfolio-list {
+  margin-top: 1rem;
+}
+
+.portfolio-list__item {
+  padding: 1.4rem;
+}
+
+.portfolio-list__item h3 {
+  margin: 0 0 0.7rem;
+}
+
+.portfolio-list__item p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.faq-section {
+  max-width: 900px;
+}
+
+.faq-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.cta-card {
+  padding: 2rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, rgba(219,234,254,0.9), rgba(255,255,255,1));
+}
+
+.cta-card h2 {
+  margin: 0 0 0.7rem;
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
+}
+
+.cta-card p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 780px;
+}
+
+@media (max-width: 980px) {
+  .hero__grid,
+  .portfolio-section__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .image-panel img,
+  .portfolio-section__image img {
+    height: 460px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cta-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero__content h1 {
+    font-size: clamp(2rem, 9vw, 2.8rem);
+    line-height: 1.15;
+  }
+
+  .hero__text {
+    font-size: 0.98rem;
+    line-height: 1.8;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .image-panel,
+  .portfolio-section__image {
+    border-radius: 22px;
+  }
+
+  .image-panel img,
+  .portfolio-section__image img {
+    height: 340px;
+  }
+
+  .floating-card {
+    position: static;
+    border-radius: 0;
+    border: 0;
+    border-top: 1px solid rgba(29, 78, 216, 0.12);
+    box-shadow: none;
+    padding: 1rem;
+  }
+
+  .floating-card h3 {
+    font-size: 1rem;
+  }
+
+  .progress-group {
+    font-size: 0.88rem;
+  }
+
+  .portfolio-list__item,
+  .cta-card {
+    padding: 1.2rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .image-panel img,
+  .portfolio-section__image img {
+    height: 280px;
+  }
+}

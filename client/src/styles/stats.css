@@ -1,0 +1,22 @@
+.stat-card {
+  padding: 1.2rem 1rem;
+  transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 54px rgba(30, 64, 175, 0.16);
+  border-color: rgba(29, 78, 216, 0.22);
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 2rem;
+  color: var(--blue);
+}
+
+.stat-card span {
+  color: rgba(15, 23, 42, 0.65);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}

@@ -1,0 +1,51 @@
+.service-card,
+.feature-card,
+.testimonial-card {
+  padding: 1.7rem;
+  transition: transform 240ms ease, border-color 240ms ease, box-shadow 240ms ease, background 240ms ease;
+}
+
+.service-card:hover,
+.feature-card:hover,
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(29, 78, 216, 0.25);
+  box-shadow: 0 24px 56px rgba(30, 64, 175, 0.18);
+  background: linear-gradient(180deg, rgba(239,246,255,0.96), rgba(255,255,255,1));
+}
+
+.service-card__index {
+  width: 54px;
+  height: 54px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  background: var(--blue);
+  color: #fff;
+  font-weight: 900;
+  margin-bottom: 1rem;
+}
+
+.service-card h3,
+.feature-card h3 {
+  margin: 0 0 0.85rem;
+  font-size: 1.25rem;
+}
+
+.service-card p,
+.feature-card p,
+.testimonial-card p {
+  margin: 0;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.testimonial-card footer {
+  margin-top: 1.25rem;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.testimonial-card footer span {
+  color: rgba(15, 23, 42, 0.55);
+}

@@ -1,0 +1,29 @@
+.footer {
+  border-top: 1px solid var(--line);
+  padding: 2rem 0;
+  background: #ffffff;
+}
+
+.footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: rgba(15, 23, 42, 0.65);
+}
+
+.footer__links {
+  display: flex;
+  gap: 1.2rem;
+}
+
+.footer__links a:hover {
+  color: var(--blue);
+}
+
+@media (max-width: 720px) {
+  .footer__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}

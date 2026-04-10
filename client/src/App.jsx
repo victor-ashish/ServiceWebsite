@@ -1,0 +1,19 @@
+import { Routes, Route } from "react-router-dom";
+import SiteLayout from "./layout/SiteLayout";
+import HomePage from "./pages/HomePage";
+import ServicesPage from "./pages/ServicesPage";
+import AboutPage from "./pages/AboutPage";
+import ContactPage from "./pages/ContactPage";
+
+export default function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<SiteLayout />}>
+        <Route index element={<HomePage />} />
+        <Route path="services" element={<ServicesPage />} />
+        <Route path="about" element={<AboutPage />} />
+        <Route path="contact" element={<ContactPage />} />
+      </Route>
+    </Routes>
+  );
+}

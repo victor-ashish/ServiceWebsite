@@ -1,0 +1,48 @@
+.process-card {
+  padding: 1.5rem;
+  transition: transform 240ms ease, border-color 240ms ease, box-shadow 240ms ease;
+}
+
+.process-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(29, 78, 216, 0.25);
+  box-shadow: 0 24px 56px rgba(30, 64, 175, 0.18);
+}
+
+.process-card__step {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--blue), #2563eb);
+  color: #fff;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.process-card h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.process-card p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+@media (max-width: 720px) {
+  .process-card {
+    padding: 1.2rem;
+  }
+
+  .process-card h3 {
+    font-size: 1rem;
+  }
+
+  .process-card p {
+    line-height: 1.7;
+    font-size: 0.95rem;
+  }
+}
